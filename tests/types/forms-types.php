@@ -62,6 +62,13 @@ function testFormGetHttpData(Form $form): void
 }
 
 
+function testFormGetSubmittedData(Form $form, Nette\Forms\Container $container): void
+{
+	assertType('array<mixed>', $form->getSubmittedData());
+	assertType('array<mixed>', $container->getSubmittedData());
+}
+
+
 function testFormContainerControls(Container $container): void
 {
 	assertType('iterable<string, Nette\Forms\Control>', $container->controls);
