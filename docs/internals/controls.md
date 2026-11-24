@@ -10,7 +10,9 @@ during data loading (`setDefaults`) and reading (`getValues`).
 - **`setValue()` (and thus `setDefaults()`) throws** for a value outside
   `$items`, unless `checkDefaultValue(false)` is called first — the classic trap
   when filling a form from the DB before `setItems()` has the full list.
-  `BackedEnum` values are unwrapped to their backing value first.
+  `BackedEnum` values are unwrapped to their backing value first; any other
+  value that is neither scalar nor `Stringable` (an array, typically from a
+  forged URL) throws even with `checkDefaultValue(false)`.
 - **`loadHttpData()` does not validate at all.** The submitted key is stored raw;
   membership is enforced lazily by **`getValue()`, which filters at read time**:
   an unknown or per-item-disabled key reads as `null` (multi: dropped). Use

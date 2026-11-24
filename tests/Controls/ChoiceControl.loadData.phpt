@@ -167,6 +167,25 @@ test('invalid value ignored with checkDefaultValue', function () use ($series) {
 });
 
 
+test('non-scalar value throws even with checkDefaultValue', function () use ($series) {
+	$form = new Form;
+	$form->allowCrossOrigin();
+	$input = $form['select'] = new ChoiceControl(null, $series);
+	Assert::exception(
+		fn() => $input->setValue(['red-dwarf']),
+		Nette\InvalidArgumentException::class,
+		"Value must be scalar or null, array given in field 'select'.",
+	);
+
+	$input->checkDefaultValue(false);
+	Assert::exception(
+		fn() => $input->setValue(new stdClass),
+		Nette\InvalidArgumentException::class,
+		"Value must be scalar or null, stdClass given in field 'select'.",
+	);
+});
+
+
 test('dateTime object as value', function () {
 	$form = new Form;
 	$form->allowCrossOrigin();
