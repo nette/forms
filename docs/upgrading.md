@@ -1,5 +1,10 @@
 # Upgrading nette/forms
 
+## 3.3.2
+
+- **Changed** `Nette\Forms\Controls\BaseControl::getControlPart()` now throws `Nette\InvalidStateException` when `getControl()` returns a string; previously it returned `null`; check the result of `getControl()` instead if you relied on it (d160c600)
+- **Changed** `Nette\Forms\Controls\BaseControl::getLabelPart()` now throws `Nette\InvalidStateException` when `getLabel()` returns a string; previously it returned `null`; check the result of `getLabel()` instead if you relied on it (d160c600)
+
 ## 3.3.1
 
 - **Signature** `Nette\Forms\Controls\ChoiceControl::setDisabled()`: the parameter is named `$state`; previously `$value`, so a named argument must be renamed (0ad7d698)
