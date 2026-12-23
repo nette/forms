@@ -1,6 +1,9 @@
 Nette Forms: greatly facilitates web forms
 ==========================================
 
+> [!WARNING]
+> Version 2.2 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/forms).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/forms.svg)](https://packagist.org/packages/nette/forms)
 [![Build Status](https://travis-ci.org/nette/forms.svg?branch=v2.2)](https://travis-ci.org/nette/forms)
 
