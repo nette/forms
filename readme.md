@@ -1,6 +1,9 @@
 Nette Forms: greatly facilitates web forms
 ==========================================
 
+> [!WARNING]
+> Version 2.4 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/forms).
+
 Nette\Forms greatly facilitates creating and processing web forms. What it can really do?
 
 - validate sent data both client-side (JavaScript) and server-side
