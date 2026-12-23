@@ -1,6 +1,9 @@
 Nette Forms: greatly facilitates web forms
 ==========================================
 
+> [!WARNING]
+> Version 3.1 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/forms).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/forms.svg)](https://packagist.org/packages/nette/forms)
 [![Tests](https://github.com/nette/forms/workflows/Tests/badge.svg?branch=master)](https://github.com/nette/forms/actions)
 [![Coverage Status](https://coveralls.io/repos/github/nette/forms/badge.svg?branch=master)](https://coveralls.io/github/nette/forms?branch=master)
